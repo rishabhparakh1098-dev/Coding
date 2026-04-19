@@ -1,0 +1,5 @@
+driveletter=input("Enter Drive Letter: ")
+path=input("Enter Path: ")
+filename=input("Enter File Name: ")
+extension=input("Enter Extension: ")
+print(driveletter,":",path,'\\',filename,".",extension)

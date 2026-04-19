@@ -1,0 +1,7 @@
+print("  Sales Tax Rates  ")
+print("  ===============  ")
+print("California: 13.3%  ")
+print("Hawaii: 11%        ")
+print("New York: 10.9%    ")
+print("New Jersey: 10.75% ")
+print("Oregon: 9.9%       ")

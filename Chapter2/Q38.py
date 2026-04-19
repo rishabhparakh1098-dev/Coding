@@ -1,0 +1,5 @@
+r1=float(input("Enter the resistance across R1: "))
+r2=float(input("Enter the resistance across R2: "))
+r3=float(input("Enter the resistance across R3: "))
+tr=r1+(((1/r2)+(1/r3))**(-1))
+print("The total resistance is %.2f"%tr,"ohms.")
